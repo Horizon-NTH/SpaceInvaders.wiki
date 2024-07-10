@@ -57,7 +57,7 @@ Here is its statistics:
 The Bomber spaceship is a spaceship that shoots a bullet that goes straight and can damage multiple enemies at a time.
 When the shot hits an enemy, it explodes and damages all the enemies around the hit enemy.
 
-![Bomber shot](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/lasers/bomber.png)
+<img alt="Bomber shot" height="50" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/lasers/bomber.png" width="50"/>
 
 Here is its statistics:
 
