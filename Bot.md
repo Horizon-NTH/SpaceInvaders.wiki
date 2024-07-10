@@ -10,7 +10,7 @@ they will have a shield protection like the one below that appears
 to protect them, but be reassured your shots can still touch
 them even if they have this protection
 
-![Bot shield](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/explosions/bot_protection.png)
+<img alt="Bot shield" height="60" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/explosions/bot_protection.png" width="60"/>
 
 Like you, they have three levels, a health bar and spawn randomly
 with one shield protection or an invincibility for a short time.
