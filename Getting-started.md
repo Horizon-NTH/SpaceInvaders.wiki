@@ -33,11 +33,13 @@ You also have to button on the menu:
 - **Sound effects**: You can enable or disable the sound effects of the game. This
   means all the shots sound, explosions sound, etc.
 
-![Sound effect button](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/sfx_on.png)
+<img alt="Sound effect button" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/sfx_on.png" width="100"/>
+<img alt="No sound effect button" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/sfx_off.png" width="100"/>
 
 - **Music**: You can enable or disable the music of the game played in the background.
 
-![Music button](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/music_on.png)
+<img alt="Music button" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/music_on.png" width="100"/>
+<img alt="No music button" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/music_off.png" width="100"/>
 
 ## [In game](#table-of-contents)
 
@@ -89,10 +91,15 @@ When you die, the game shows you the death menu. You can see your score, and the
 you died in.
 You will now have the choice between three options:
 - **Restart**: Restart the game from the first wave.
-![Restart button](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/restart.png)
+
+<img alt="Restart button" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/restart.png" width="100"/>
+
 - **Main menu**: Go back to the main menu.
-![Main menu button](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/home.png)
+
+<img alt="Main menu button" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/home.png" width="100"/>
+
 - **Exit**: Exit the game.
-![Exit button](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/exit.png)
+
+<img alt="Exit button" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/icons/exit.png" width="100"/>
 
 That's all for the game, now you can start playing and **have fun**! 🚀
