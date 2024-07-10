@@ -82,7 +82,7 @@ at the maximum health you will get a **1000** points bonus, same for the shield.
 
 ## Level up
 
-![Level up power-up](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/power_up/level_up.png)
+<img alt="Level up power-up" height="50" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/power_up/level_up.png" width="50"/>
 
 This power-up will give you +1 level to your spaceship. Increasing the power of your spaceship.  
 >Taking this power-up will give you **2000** points but if you were already at the maximum level, 
