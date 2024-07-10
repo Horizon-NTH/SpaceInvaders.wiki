@@ -15,7 +15,7 @@ them even if they have this protection
 Like you, they have three levels, a health bar and spawn randomly
 with one shield protection or an invincibility for a short time.
 
-Here is the bot at their different levels and their shots:
+Here is the bot at their different levels and their shots:  
 -**Level 1**:  
 ![Bot level 1](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/spaceships/bot_1.gif)
 ![Bot shot level 1](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/lasers/laser_green.png)  
