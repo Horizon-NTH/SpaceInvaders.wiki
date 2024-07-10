@@ -1,6 +1,6 @@
 # Introduction
 
-![SpaceInvaders logo](https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/logo.png)
+<img alt="SpaceInvaders logo" height="100" src="https://github.com/Horizon-NTH/SpaceInvaders/blob/master/assets/textures/logo.png" width="100"/>
 
 **SpaceInvaders** is a game inspired by the famous [arcade game](https://en.wikipedia.org/wiki/Space_Invaders).
 Here is the wiki for the game, which provides comprehensive information about the game and its features.
